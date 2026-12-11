@@ -36,6 +36,22 @@ The system supports four main user roles:
 - **Dashboards:** Separate dashboards for each user role.
 - **Profile Management:** Update account and password information.
 
+## Dashboard Screenshots
+
+The following screenshots provide an overview of the system dashboard and its main interface.
+
+<p align="center">
+  <img src="public/images/dashboard-1.png" width="90%" alt="Dashboard Screenshot 1">
+</p>
+
+<p align="center">
+  <img src="public/images/dashboard-2.png" width="90%" alt="Dashboard Screenshot 2">
+</p>
+
+<p align="center">
+  <img src="public/images/dashboard-3.png" width="90%" alt="Dashboard Screenshot 3">
+</p>
+
 ## Technologies Used
 
 | Technology | Purpose |
