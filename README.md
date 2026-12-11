@@ -1,58 +1,175 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# University Grade Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A web-based academic management system developed using Laravel to manage students, teachers, courses, enrollments, academic grades, and student performance.
 
-## About Laravel
+## Project Overview
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+The **University Grade Management System** is designed to simplify and organize academic activities within a university.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+The system provides role-based access for administrators, registrars, teachers, and students. It supports academic record management, course assignments, grade submission and approval, GPA/CGPA calculation, and transcript generation.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## User Roles
 
-## Learning Laravel
+The system supports four main user roles:
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+| Role | Responsibilities |
+|---|---|
+| Admin | Manages users, academic structures, and system operations. |
+| Registrar | Manages academic records, enrollments, and grade approvals. |
+| Teacher | Views assigned courses and students and submits grades. |
+| Student | Views enrolled courses, grades, GPA/CGPA, and academic results. |
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Main Features
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+- **User Management:** Role-based authentication and access control.
+- **Student Management:** Create, update, view, and manage student records.
+- **Teacher Management:** Manage teacher accounts and information.
+- **Department and Program Management:** Organize academic departments and programs.
+- **Section Management:** Manage student sections and academic periods.
+- **Course Management:** Create and manage courses and credit hours.
+- **Course Offerings:** Assign courses, teachers, and sections for academic periods.
+- **Student Enrollment:** Manage student course registrations.
+- **Grade Management:** Teachers submit student grades for approval.
+- **Grade Approval:** Admins and registrars review and approve submitted grades.
+- **GPA and CGPA Calculation:** Calculate student academic performance using course credit hours.
+- **Transcript Generation:** Generate and download academic transcripts in PDF format.
+- **Dashboards:** Separate dashboards for each user role.
+- **Profile Management:** Update account and password information.
 
-## Agentic Development
+## Technologies Used
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+| Technology | Purpose |
+|---|---|
+| PHP 8.5 | Backend programming |
+| Laravel 13 | Web application framework |
+| SQLite | Database |
+| Blade | Server-side templating |
+| Bootstrap 5 | User interface |
+| JavaScript | Frontend interactions |
+| Chart.js | Academic performance charts |
+| Vite | Frontend asset management |
+| DomPDF | PDF report generation |
+
+## System Requirements
+
+- PHP 8.5 or compatible version
+- Composer
+- Node.js and npm
+- SQLite
+- Git
+
+## Installation Guide
+
+### 1. Clone the Repository
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+git clone https://github.com/Dj1-cyber/Grade-Management-System.git
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+### 2. Navigate to the Project Directory
 
-## Contributing
+```bash
+cd Grade-Management-System
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 3. Install PHP Dependencies
 
-## Code of Conduct
+```bash
+composer install
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 4. Install Frontend Dependencies
 
-## Security Vulnerabilities
+```bash
+npm install
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 5. Configure Environment
 
-## License
+Copy the example environment file:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```bash
+copy .env.example .env
+```
+
+Generate the application key:
+
+```bash
+php artisan key:generate
+```
+
+### 6. Configure SQLite Database
+
+Create an empty SQLite database file at:
+
+```text
+database/database.sqlite
+```
+
+Ensure that the database connection in `.env` is configured for SQLite.
+
+### 7. Run Database Migrations
+
+```bash
+php artisan migrate
+```
+
+### 8. Build Frontend Assets
+
+```bash
+npm run build
+```
+
+### 9. Start the Development Server
+
+```bash
+php artisan serve
+```
+
+Open the application in your browser:
+
+```text
+http://127.0.0.1:8000
+```
+
+## Academic Grading Scale
+
+The system uses the following grading scale:
+
+| Score Range | Letter Grade |
+|---|---|
+| Above 90 | A+ |
+| 86–90 | A |
+| 81–85 | A- |
+| 76–80 | B+ |
+| 71–75 | B |
+| 66–70 | B- |
+| 61–65 | C+ |
+| 51–60 | C |
+| 46–50 | C- |
+| 41–45 | D |
+| 0–40 | F |
+
+GPA and CGPA calculations consider course credit hours and grade points.
+
+## Security Notes
+
+- The `.env` file contains local environment configuration and must not be committed.
+- The actual SQLite database and its records are excluded from the repository.
+- `.env.example` provides a configuration template.
+- Role-based middleware restricts access to authorized users.
+
+## Repository
+
+GitHub: https://github.com/Dj1-cyber/Grade-Management-System
+
+## Developer
+
+**Dejene Wendimu**
+
+- GitHub: https://github.com/Dj1-cyber
+- LinkedIn: https://www.linkedin.com/in/djo-wandimu-2108a0433/
+
+---
+
+*University Grade Management System — Academic Management Made Easier.*
