@@ -1,0 +1,2138 @@
+/* =====================================================
+   RVU GRADE MANAGEMENT SYSTEM
+   PROFESSIONAL DASHBOARD THEME
+   PART 1 - FOUNDATION & CORE COMPONENTS
+===================================================== */
+
+
+/* =====================================================
+   GLOBAL VARIABLES
+===================================================== */
+
+:root {
+
+    --primary: #0d6efd;
+    --secondary: #6c757d;
+    --success: #198754;
+    --danger: #dc3545;
+    --warning: #ffc107;
+    --info: #0dcaf0;
+    --dark: #212529;
+    --light: #f8f9fa;
+
+    --bg-main: #f5f7fb;
+
+    --card-radius: 18px;
+
+    --shadow-sm:
+        0 5px 15px rgba(0,0,0,.08);
+
+    --shadow-lg:
+        0 20px 45px rgba(0,0,0,.15);
+
+    --transition:
+        all .35s ease;
+
+}
+
+
+/* =====================================================
+   BODY
+===================================================== */
+
+body {
+
+    background: var(--bg-main);
+
+    font-family:
+        "Segoe UI",
+        Tahoma,
+        Geneva,
+        Verdana,
+        sans-serif;
+
+    color:#343a40;
+
+}
+
+
+/* =====================================================
+   GLOBAL CARD STYLE
+===================================================== */
+
+.card {
+
+    border:none;
+
+    border-radius:
+        var(--card-radius);
+
+    transition:
+        var(--transition);
+
+    overflow:hidden;
+
+}
+
+
+.card:hover {
+
+    transform:
+        translateY(-4px);
+
+    box-shadow:
+        var(--shadow-sm);
+
+}
+
+
+/* =====================================================
+   DASHBOARD HEADER
+===================================================== */
+
+.dashboard-header-card {
+
+
+    border-radius:
+        22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0d6efd,
+            #4f8dfd
+        );
+
+    color:white;
+
+    padding:30px;
+
+    box-shadow:
+        var(--shadow-lg);
+
+    transition:
+        var(--transition);
+
+}
+
+
+.dashboard-header-card:hover {
+
+    transform:
+        translateY(-5px);
+
+}
+
+
+/* =====================================================
+   HEADER ICON
+===================================================== */
+
+.dashboard-header-card
+.bg-primary {
+
+
+    box-shadow:
+        0 10px 25px
+        rgba(0,0,0,.2);
+
+}
+
+
+/* =====================================================
+   TYPOGRAPHY
+===================================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+
+    font-weight:700;
+
+}
+
+
+.text-primary {
+
+    color:
+        var(--primary)!important;
+
+}
+
+
+/* =====================================================
+   BADGES
+===================================================== */
+
+.badge {
+
+    border-radius:
+        10px;
+
+    padding:
+        7px 12px;
+
+    font-weight:
+        600;
+
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.btn {
+
+
+    border-radius:
+        12px;
+
+    transition:
+        var(--transition);
+
+}
+
+
+.btn:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 8px 18px
+        rgba(0,0,0,.15);
+
+}
+
+
+/* =====================================================
+   STATISTICS CARDS
+===================================================== */
+
+.stats-card {
+
+
+    position:relative;
+
+    border-radius:
+        20px;
+
+    overflow:hidden;
+
+    transition:
+        var(--transition);
+
+}
+
+
+
+.stats-card:hover {
+
+
+    transform:
+        translateY(-8px);
+
+    box-shadow:
+        var(--shadow-lg);
+
+}
+
+
+
+/* shine effect */
+
+.stats-card::before {
+
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:80%;
+
+    height:100%;
+
+
+    background:
+        rgba(255,255,255,.18);
+
+
+    transform:
+        skewX(-25deg);
+
+
+    transition:
+        .8s;
+
+
+}
+
+
+.stats-card:hover::before {
+
+
+    left:140%;
+
+
+}
+
+
+/* =====================================================
+   STAT NUMBER
+===================================================== */
+
+
+.card-number {
+
+
+    font-size:
+        2.4rem;
+
+
+    font-weight:
+        800;
+
+
+    line-height:
+        1;
+
+
+    margin:
+        12px 0;
+
+
+}
+
+
+
+.card-title-small {
+
+
+    text-transform:
+        uppercase;
+
+
+    letter-spacing:
+        1px;
+
+
+    font-size:
+        .85rem;
+
+
+    opacity:
+        .9;
+
+
+}
+
+
+/* =====================================================
+   STAT ICON
+===================================================== */
+
+
+.stats-icon {
+
+
+    width:
+        70px;
+
+
+    height:
+        70px;
+
+
+    border-radius:
+        50%;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    font-size:
+        30px;
+
+
+    background:
+        rgba(255,255,255,.20);
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+.stats-card:hover .stats-icon {
+
+
+    transform:
+        scale(1.15)
+        rotate(10deg);
+
+
+}
+/* =====================================================
+   CARD CONTENT IMPROVEMENTS
+===================================================== */
+
+.stats-progress{
+
+    height:6px;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    margin-top:12px;
+
+}
+
+.stats-growth{
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+}
+
+.card-body small{
+
+    opacity:.9;
+
+}
+/* =====================================================
+   PART 2 - STATISTICS FINISHING
+   PROGRESS BARS
+   KPI CARDS
+   ANIMATIONS
+   QUICK ACTIONS
+===================================================== */
+
+
+/* =====================================================
+   STATISTICS GROWTH TEXT
+===================================================== */
+
+.stats-growth {
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:5px;
+
+}
+
+
+
+/* =====================================================
+   STATISTICS PROGRESS BAR
+===================================================== */
+
+
+.stats-progress {
+
+
+    height:7px;
+
+    border-radius:50px;
+
+    background:
+        rgba(255,255,255,.25);
+
+    overflow:hidden;
+
+}
+
+
+
+.stats-progress .progress-bar {
+
+
+    border-radius:
+        50px;
+
+
+    animation:
+        progressAnimation
+        1.5s ease;
+
+
+}
+
+
+
+@keyframes progressAnimation {
+
+
+    from {
+
+        width:0;
+
+    }
+
+
+}
+
+
+
+/* =====================================================
+   KPI DASHBOARD CARDS
+===================================================== */
+
+
+.kpi-card {
+
+
+    border-radius:
+        20px;
+
+
+    padding:
+        25px;
+
+
+    position:
+        relative;
+
+
+    overflow:
+        hidden;
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+.kpi-card:hover {
+
+
+    transform:
+        translateY(-8px);
+
+
+    box-shadow:
+        var(--shadow-lg);
+
+
+}
+
+
+
+.kpi-card h2 {
+
+
+    font-size:
+        2.5rem;
+
+
+    font-weight:
+        800;
+
+
+}
+
+
+
+/* =====================================================
+   GLASS EFFECT CARD
+===================================================== */
+
+
+.glass-card {
+
+
+    background:
+        rgba(255,255,255,.75);
+
+
+    backdrop-filter:
+        blur(12px);
+
+
+    border:
+        1px solid
+        rgba(255,255,255,.3);
+
+
+}
+
+
+
+/* =====================================================
+   CHART CONTAINER PREPARATION
+===================================================== */
+
+
+canvas {
+
+
+    max-width:
+        100%;
+
+
+}
+
+
+
+/* =====================================================
+   CHART CARD STYLE
+===================================================== */
+
+
+.chart-card {
+
+
+    border-radius:
+        22px;
+
+
+    overflow:
+        hidden;
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+.chart-card:hover {
+
+
+    transform:
+        translateY(-6px);
+
+
+    box-shadow:
+        var(--shadow-lg);
+
+
+}
+
+
+
+.chart-card .card-header {
+
+
+    padding:
+        18px 22px;
+
+
+    border:
+        none;
+
+
+    font-weight:
+        700;
+
+
+}
+
+
+
+.chart-card .card-body {
+
+
+    min-height:
+        340px;
+
+
+}
+
+
+
+/* =====================================================
+   QUICK NAVIGATION
+===================================================== */
+
+
+.quick-nav-card {
+
+
+    border-radius:
+        20px;
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+.quick-nav-card:hover {
+
+
+    transform:
+        translateY(-5px);
+
+
+    box-shadow:
+        var(--shadow-sm);
+
+
+}
+
+
+
+.quick-nav-card .btn {
+
+
+    padding:
+        18px;
+
+
+    font-weight:
+        600;
+
+
+}
+
+
+
+/* =====================================================
+   TABLE DESIGN
+===================================================== */
+
+
+.table {
+
+
+    border-radius:
+        15px;
+
+
+    overflow:
+        hidden;
+
+
+}
+
+
+
+.table thead th {
+
+
+    font-weight:
+        700;
+
+
+    text-transform:
+        uppercase;
+
+
+    font-size:
+        .85rem;
+
+
+    letter-spacing:
+        .5px;
+
+
+}
+
+
+
+.table tbody tr {
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+.table tbody tr:hover {
+
+
+    background:
+        rgba(13,110,253,.06);
+
+
+    transform:
+        scale(1.01);
+
+
+}
+
+
+
+/* =====================================================
+   RECENT ACTIVITY
+===================================================== */
+
+
+.activity-item {
+
+
+    padding:
+        15px;
+
+
+    border-radius:
+        15px;
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+.activity-item:hover {
+
+
+    background:
+        #f8f9fa;
+
+
+}
+
+
+
+/* =====================================================
+   NOTIFICATION BOX
+===================================================== */
+
+
+.alert {
+
+
+    border:
+        none;
+
+
+    border-radius:
+        15px;
+
+
+    padding:
+        15px 18px;
+
+
+}
+
+
+
+.alert:hover {
+
+
+    transform:
+        translateX(5px);
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+/* =====================================================
+   TOP STUDENT BADGE
+===================================================== */
+
+
+.top-student-badge {
+
+
+    padding:
+        8px 14px;
+
+
+    border-radius:
+        50px;
+
+
+    font-weight:
+        700;
+
+
+}
+
+
+
+/* =====================================================
+   ACADEMIC CALENDAR BOX
+===================================================== */
+
+
+.calendar-box {
+
+
+    border-radius:
+        18px;
+
+
+    padding:
+        20px;
+
+
+    background:
+        white;
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+.calendar-box:hover {
+
+
+    transform:
+        translateY(-5px);
+
+
+    box-shadow:
+        var(--shadow-sm);
+
+
+}
+
+
+
+/* =====================================================
+   FADE UP PAGE ANIMATION
+===================================================== */
+
+
+.fade-up {
+
+
+    animation:
+        fadeUp .6s ease;
+
+
+}
+
+
+
+@keyframes fadeUp {
+
+
+    from {
+
+
+        opacity:
+            0;
+
+
+        transform:
+            translateY(25px);
+
+
+    }
+
+
+    to {
+
+
+        opacity:
+            1;
+
+
+        transform:
+            translateY(0);
+
+
+    }
+
+
+}
+
+
+
+/* =====================================================
+   LOADING SHADOW EFFECT
+===================================================== */
+
+
+.loading-pulse {
+
+
+    animation:
+        pulse 1.5s infinite;
+
+
+}
+
+
+
+@keyframes pulse {
+
+
+    0% {
+
+
+        opacity:
+            .6;
+
+
+    }
+
+
+    50% {
+
+
+        opacity:
+            1;
+
+
+    }
+
+
+    100% {
+
+
+        opacity:
+            .6;
+
+
+    }
+
+
+}
+/* =====================================================
+   PART 3 - CHARTS
+   TABLE POLISH
+   FOOTER
+   RESPONSIVE DESIGN
+   MOBILE OPTIMIZATION
+===================================================== */
+
+
+/* =====================================================
+   CHART HEADER IMPROVEMENT
+===================================================== */
+
+
+.chart-card .card-header h5 {
+
+
+    font-size:
+        1.1rem;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:8px;
+
+
+}
+
+
+
+.chart-card .card-footer {
+
+
+    background:
+        #fafafa;
+
+
+    border-top:
+        1px solid #eeeeee;
+
+
+    padding:
+        12px 20px;
+
+
+    color:
+        #6c757d;
+
+
+    font-size:
+        .85rem;
+
+
+}
+
+
+
+/* =====================================================
+   CHART ICON
+===================================================== */
+
+
+.chart-icon {
+
+
+    width:
+        42px;
+
+
+    height:
+        42px;
+
+
+    border-radius:
+        50%;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+}
+
+
+
+/* =====================================================
+   TOP PERFORMING STUDENTS TABLE
+===================================================== */
+
+
+.top-student-table {
+
+
+    border-radius:
+        18px;
+
+
+    overflow:
+        hidden;
+
+
+}
+
+
+
+.top-student-table tbody tr {
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+.top-student-table tbody tr:hover {
+
+
+    background:
+        rgba(25,135,84,.08);
+
+
+    transform:
+        translateX(5px);
+
+
+}
+
+
+
+/* =====================================================
+   TOP COURSE SECTION
+===================================================== */
+
+
+.course-card {
+
+
+    border-radius:
+        20px;
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+.course-card:hover {
+
+
+    transform:
+        translateY(-5px);
+
+
+    box-shadow:
+        var(--shadow-sm);
+
+
+}
+
+
+
+.course-code {
+
+
+    padding:
+        6px 12px;
+
+
+    border-radius:
+        50px;
+
+
+    font-weight:
+        700;
+
+
+}
+
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+
+.dashboard-footer {
+
+
+    border-radius:
+        18px;
+
+
+    padding:
+        25px;
+
+
+    background:
+        white;
+
+
+    text-align:
+        center;
+
+
+    box-shadow:
+        var(--shadow-sm);
+
+
+}
+
+
+
+.dashboard-footer h6 {
+
+
+    font-weight:
+        700;
+
+
+}
+
+
+
+/* =====================================================
+   SYSTEM STATUS INDICATOR
+===================================================== */
+
+
+.system-online {
+
+
+    display:
+        inline-flex;
+
+
+    align-items:center;
+
+
+    gap:8px;
+
+
+    color:
+        #198754;
+
+
+    font-weight:
+        600;
+
+
+}
+
+
+
+.system-online::before {
+
+
+    content:"";
+
+
+    width:
+        10px;
+
+
+    height:
+        10px;
+
+
+    border-radius:
+        50%;
+
+
+    background:
+        #198754;
+
+
+    animation:
+        blink 1.5s infinite;
+
+
+}
+
+
+
+@keyframes blink {
+
+
+    0% {
+
+
+        opacity:
+            1;
+
+
+    }
+
+
+    50% {
+
+
+        opacity:
+            .3;
+
+
+    }
+
+
+    100% {
+
+
+        opacity:
+            1;
+
+
+    }
+
+
+}
+
+
+
+/* =====================================================
+   SCROLL BAR DESIGN
+===================================================== */
+
+
+::-webkit-scrollbar {
+
+
+    width:
+        8px;
+
+
+}
+
+
+
+::-webkit-scrollbar-track {
+
+
+    background:
+        #f1f1f1;
+
+
+}
+
+
+
+::-webkit-scrollbar-thumb {
+
+
+    background:
+        #0d6efd;
+
+
+    border-radius:
+        50px;
+
+
+}
+
+
+
+::-webkit-scrollbar-thumb:hover {
+
+
+    background:
+        #0a58ca;
+
+
+}
+
+
+
+/* =====================================================
+   RESPONSIVE TABLET
+===================================================== */
+
+
+@media(max-width:992px){
+
+
+    .dashboard-header-card {
+
+
+        padding:
+            20px;
+
+
+    }
+
+
+    .card-number {
+
+
+        font-size:
+            2rem;
+
+
+    }
+
+
+    .stats-icon {
+
+
+        width:
+            60px;
+
+
+        height:
+            60px;
+
+
+        font-size:
+            25px;
+
+
+    }
+
+
+}
+
+
+
+/* =====================================================
+   RESPONSIVE MOBILE
+===================================================== */
+
+
+@media(max-width:768px){
+
+
+    body {
+
+
+        overflow-x:
+            hidden;
+
+
+    }
+
+
+
+    .dashboard-header-card {
+
+
+        text-align:
+            center;
+
+
+    }
+
+
+
+    .dashboard-header-card h2 {
+
+
+        font-size:
+            1.6rem;
+
+
+    }
+
+
+
+    .card {
+
+
+        border-radius:
+            15px;
+
+
+    }
+
+
+
+    .stats-card {
+
+
+        margin-bottom:
+            15px;
+
+
+    }
+
+
+
+    .card-number {
+
+
+        font-size:
+            1.7rem;
+
+
+    }
+
+
+
+    .stats-icon {
+
+
+        width:
+            55px;
+
+
+        height:
+            55px;
+
+
+        font-size:
+            22px;
+
+
+    }
+
+
+
+    .chart-card .card-body {
+
+
+        min-height:
+            280px;
+
+
+    }
+
+
+
+    .table {
+
+
+        font-size:
+            .85rem;
+
+
+    }
+
+
+
+}
+
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+
+@media(max-width:480px){
+
+
+    .dashboard-header-card {
+
+
+        padding:
+            15px;
+
+
+    }
+
+
+
+    h2 {
+
+
+        font-size:
+            1.4rem;
+
+
+    }
+
+
+
+    .btn {
+
+
+        width:
+            100%;
+
+
+    }
+
+
+
+    .badge {
+
+
+        font-size:
+            .75rem;
+
+
+    }
+
+
+
+}
+/* =====================================================
+   PART 4 - FINAL POLISH
+   DARK MODE READY
+   UTILITY CLASSES
+   PRINT SUPPORT
+   PROFESSIONAL TOUCHES
+===================================================== */
+
+
+/* =====================================================
+   SMOOTH PAGE TRANSITION
+===================================================== */
+
+.dashboard-container {
+
+    animation:
+        fadeInDashboard .6s ease;
+
+}
+
+
+@keyframes fadeInDashboard {
+
+
+    from {
+
+        opacity:0;
+
+    }
+
+
+    to {
+
+        opacity:1;
+
+    }
+
+}
+
+
+
+/* =====================================================
+   PROFESSIONAL SHADOW UTILITIES
+===================================================== */
+
+
+.shadow-soft {
+
+
+    box-shadow:
+        0 10px 30px
+        rgba(0,0,0,.08);
+
+
+}
+
+
+
+.shadow-hover {
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+.shadow-hover:hover {
+
+
+    box-shadow:
+        0 20px 45px
+        rgba(0,0,0,.15);
+
+
+    transform:
+        translateY(-5px);
+
+
+}
+
+
+
+/* =====================================================
+   ROUNDED UTILITIES
+===================================================== */
+
+
+.rounded-dashboard {
+
+
+    border-radius:
+        20px!important;
+
+
+}
+
+
+
+.rounded-small {
+
+
+    border-radius:
+        12px!important;
+
+
+}
+
+
+
+/* =====================================================
+   GRADIENT BACKGROUNDS
+===================================================== */
+
+
+.bg-gradient-primary {
+
+
+    background:
+        linear-gradient(
+            135deg,
+            #0d6efd,
+            #4f8dfd
+        );
+
+
+}
+
+
+
+.bg-gradient-success {
+
+
+    background:
+        linear-gradient(
+            135deg,
+            #198754,
+            #42c88a
+        );
+
+
+}
+
+
+
+.bg-gradient-danger {
+
+
+    background:
+        linear-gradient(
+            135deg,
+            #dc3545,
+            #ff7582
+        );
+
+
+}
+
+
+
+.bg-gradient-dark {
+
+
+    background:
+        linear-gradient(
+            135deg,
+            #212529,
+            #495057
+        );
+
+
+}
+
+
+
+/* =====================================================
+   ICON CIRCLE STYLE
+===================================================== */
+
+
+.icon-circle {
+
+
+    width:
+        55px;
+
+
+    height:
+        55px;
+
+
+    border-radius:
+        50%;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    font-size:
+        24px;
+
+
+}
+
+
+
+/* =====================================================
+   EMPTY STATE
+===================================================== */
+
+
+.empty-state {
+
+
+    padding:
+        40px;
+
+
+    text-align:
+        center;
+
+
+    color:
+        #6c757d;
+
+
+}
+
+
+
+.empty-state i {
+
+
+    font-size:
+        45px;
+
+
+    margin-bottom:
+        15px;
+
+
+}
+
+
+
+/* =====================================================
+   SEARCH INPUT STYLE
+===================================================== */
+
+
+.dashboard-search {
+
+
+    border-radius:
+        50px;
+
+
+    padding:
+        12px 20px;
+
+
+    border:
+        1px solid #ddd;
+
+
+    transition:
+        var(--transition);
+
+
+}
+
+
+
+.dashboard-search:focus {
+
+
+    border-color:
+        var(--primary);
+
+
+    box-shadow:
+        0 0 0 .2rem
+        rgba(13,110,253,.15);
+
+
+}
+
+
+
+/* =====================================================
+   DARK MODE PREPARATION
+===================================================== */
+
+
+.dark-dashboard {
+
+
+    background:
+        #121212;
+
+
+    color:
+        #ffffff;
+
+
+}
+
+
+
+.dark-dashboard .card {
+
+
+    background:
+        #1f1f1f;
+
+
+    color:
+        #ffffff;
+
+
+}
+
+
+
+.dark-dashboard .table {
+
+
+    color:
+        #ffffff;
+
+
+}
+
+
+
+.dark-dashboard .table tbody tr:hover {
+
+
+    background:
+        rgba(255,255,255,.05);
+
+
+}
+
+
+
+/* =====================================================
+   ACCESSIBILITY IMPROVEMENT
+===================================================== */
+
+
+button,
+a {
+
+
+    outline:none;
+
+
+}
+
+
+
+button:focus,
+a:focus {
+
+
+    box-shadow:
+        0 0 0 .2rem
+        rgba(13,110,253,.25);
+
+
+}
+
+
+
+/* =====================================================
+   PRINT VERSION
+===================================================== */
+
+
+@media print {
+
+
+    body {
+
+
+        background:white;
+
+
+    }
+
+
+
+    .btn,
+    .quick-nav-card,
+    .dashboard-search {
+
+
+        display:none!important;
+
+
+    }
+
+
+
+    .card {
+
+
+        box-shadow:none!important;
+
+
+        border:
+            1px solid #ddd;
+
+
+    }
+
+
+
+}
+
+
+
+/* =====================================================
+   FINAL DASHBOARD POLISH
+===================================================== */
+
+
+.dashboard-title {
+
+
+    font-size:
+        2rem;
+
+
+    font-weight:
+        800;
+
+
+}
+
+
+
+.dashboard-subtitle {
+
+
+    color:
+        rgba(255,255,255,.8);
+
+
+}
+
+
+
+.divider {
+
+
+    height:
+        2px;
+
+
+    background:
+        linear-gradient(
+            to right,
+            transparent,
+            #0d6efd,
+            transparent
+        );
+
+
+    margin:
+        20px 0;
+
+    .filter-badge{
+
+    font-size:14px;
+    padding:8px 14px;
+    border-radius:20px;
+
+}
+
+
+}
+
+
+
+/* =====================================================
+   END OF RVU DASHBOARD CSS
+===================================================== */
