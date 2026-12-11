@@ -174,3 +174,14 @@ GitHub: https://github.com/Dj1-cyber/Grade-Management-System
 ---
 
 *University Grade Management System — Academic Management Made Easier.*
+
+## Dashboard Screenshots
+
+### Dashboard – Overview
+![Dashboard Overview](public/images/dashboard-1.png)
+
+### Dashboard – Statistics
+![Dashboard Statistics](public/images/dashboard-2.png)
+
+### Dashboard – Additional Details
+![Dashboard Details](public/images/dashboard-3.png)
