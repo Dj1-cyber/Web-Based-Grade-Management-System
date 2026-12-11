@@ -13,7 +13,7 @@
             </h2>
 
             <p class="text-muted mb-0">
-                RVU Grade Management System
+                University Grade Management System
             </p>
 
         </div>

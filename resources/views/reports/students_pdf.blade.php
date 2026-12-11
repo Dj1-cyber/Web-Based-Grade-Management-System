@@ -540,7 +540,7 @@
     <div class="footer">
 
         <span class="footer-title">
-            RVU Grade Management System
+            University Grade Management System
         </span>
 
         &nbsp; | &nbsp;

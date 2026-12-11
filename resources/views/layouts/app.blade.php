@@ -11,7 +11,7 @@
     <meta name="csrf-token"
           content="{{ csrf_token() }}">
 
-    <title>{{ config('app.name', 'RVU Grade Management System') }}</title>
+    <title>{{ config('app.name', 'University Grade Management System') }}</title>
 
 
     {{-- =====================================================
@@ -1149,17 +1149,17 @@ table {
             </div>
 
 
-            <div class="sidebar-brand">
+             <div class="sidebar-brand">
 
-                <h4>
-                    RVU
-                </h4>
+            <h4>
+                University
+            </h4>
 
-                <small>
-                    Grade Management System
-                </small>
+            <small>
+                Grade Management System
+            </small>
 
-            </div>
+        </div>
 
         </div>
 
@@ -1214,17 +1214,17 @@ table {
                 </button>
 
 
-                <div class="page-brand">
+            <div class="page-brand">
 
-                    <h5>
-                        Rift Valley University
-                    </h5>
+                <h5>
+                    University Grade Management System
+                </h5>
 
-                    <small>
-                        Grade Management System
-                    </small>
+                <small>
+                    Academic Management System
+                </small>
 
-                </div>
+            </div>
 
 
             </div>

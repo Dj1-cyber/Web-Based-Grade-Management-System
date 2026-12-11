@@ -2425,7 +2425,7 @@
                         <div class="col-md-5 text-md-end mt-3 mt-md-0">
 
                             <div class="small text-secondary">
-                                © {{ date('Y') }} RVU Grade Management System
+                                © {{ date('Y') }} University Grade Management System
                             </div>
 
                             <div class="small text-secondary">

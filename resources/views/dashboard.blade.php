@@ -7,7 +7,7 @@
     <div class="d-flex justify-content-between align-items-center mb-4">
         <div>
             <h2 class="fw-bold text-primary mb-0">
-                RVU Grade Management System Dashboard
+                University Grade Management System Dashboard
             </h2>
             <small class="text-muted">
                 Welcome to the Registrar Dashboard
@@ -464,7 +464,7 @@
 
             <h6 class="mb-1 text-primary">
 
-                RVU Grade Management System
+                University Grade Management System
 
             </h6>
 
