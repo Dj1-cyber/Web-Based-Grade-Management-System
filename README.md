@@ -1,10 +1,10 @@
-# University Grade Management System
+# Web-Based Grade Management System
 
 A web-based academic management system developed using Laravel to manage students, teachers, courses, enrollments, academic grades, and student performance.
 
 ## Project Overview
 
-The **University Grade Management System** is designed to simplify and organize academic activities within a university.
+The **Web-Based Grade Management System** is designed to simplify and organize academic activities within a university.
 
 The system provides role-based access for administrators, registrars, teachers, and students. It supports academic record management, course assignments, grade submission and approval, GPA/CGPA calculation, and transcript generation.
 
@@ -173,7 +173,7 @@ GitHub: https://github.com/Dj1-cyber/Grade-Management-System
 
 ---
 
-*University Grade Management System — Academic Management Made Easier.*
+*Web-Based Grade Management System — Academic Management Made Easier.*
 
 ## Dashboard Screenshots
 

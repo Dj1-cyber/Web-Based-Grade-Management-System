@@ -7,7 +7,7 @@
     <div class="d-flex justify-content-between align-items-center mb-4">
         <div>
             <h2 class="fw-bold text-primary mb-0">
-                University Grade Management System Dashboard
+                Web-Based Grade Management System Dashboard
             </h2>
             <small class="text-muted">
                 Welcome to the Registrar Dashboard
@@ -464,13 +464,13 @@
 
             <h6 class="mb-1 text-primary">
 
-                University Grade Management System
+                Web-Based Grade Management System
 
             </h6>
 
             <small class="text-muted">
 
-                Professional University Grade Management System
+                Professional Web-Based Grade Management System
 
             </small>
 

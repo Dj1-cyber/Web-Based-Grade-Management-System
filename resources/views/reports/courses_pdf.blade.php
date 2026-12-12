@@ -67,7 +67,7 @@
 
 <h2>Rift Valley University</h2>
 
-<h3>University Grade Management System</h3>
+<h3>Web-Based Grade Management System</h3>
 
 <h4>Course Report</h4>
 
@@ -130,7 +130,7 @@ Total Courses :
 
 <div class="footer">
 
-Printed by University Grade Management System
+Printed by Web-Based Grade Management System
 
 </div>
 

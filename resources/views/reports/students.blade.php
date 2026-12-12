@@ -13,7 +13,7 @@
             </h2>
 
             <p class="text-muted mb-0">
-                University Grade Management System
+                Web-Based Grade Management System
             </p>
 
         </div>

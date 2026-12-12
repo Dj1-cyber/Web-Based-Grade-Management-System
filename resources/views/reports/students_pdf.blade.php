@@ -540,7 +540,7 @@
     <div class="footer">
 
         <span class="footer-title">
-            University Grade Management System
+            Web-Based Grade Management System
         </span>
 
         &nbsp; | &nbsp;

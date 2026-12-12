@@ -2416,7 +2416,7 @@
                             </div>
 
                             <div class="small text-secondary">
-                                Professional University Grade Management System
+                                Professional Web-Based Grade Management System
                             </div>
 
                         </div>
@@ -2425,7 +2425,7 @@
                         <div class="col-md-5 text-md-end mt-3 mt-md-0">
 
                             <div class="small text-secondary">
-                                © {{ date('Y') }} University Grade Management System
+                                © {{ date('Y') }} Web-Based Grade Management System
                             </div>
 
                             <div class="small text-secondary">

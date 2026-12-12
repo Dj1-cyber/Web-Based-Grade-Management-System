@@ -57,7 +57,7 @@
 
 <h2>Rift Valley University</h2>
 
-<h3>University Grade Management System</h3>
+<h3>Web-Based Grade Management System</h3>
 
 <h4>Grade Report</h4>
 
@@ -127,7 +127,7 @@ Total Grade Records : {{ $grades->count() }}
 
 <div class="footer">
 
-Printed by University Grade Management System
+Printed by Web-Based Grade Management System
 
 </div>
 

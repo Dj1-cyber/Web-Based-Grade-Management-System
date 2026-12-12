@@ -42,7 +42,7 @@ h2,h3{
 
 <body>
 
-<h2>University Grade Management System</h2>
+<h2>Web-Based Grade Management System</h2>
 
 <h3>Teacher Report</h3>
 

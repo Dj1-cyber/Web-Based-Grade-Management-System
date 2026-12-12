@@ -962,7 +962,7 @@
 
         <small class="text-muted">
 
-            Professional University Grade Management System
+            Professional Web-Based Grade Management System
 
         </small>
 
