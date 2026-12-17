@@ -64,7 +64,8 @@ The system supports four main user roles:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Dj1-cyber/Grade-Management-System.git
+git clone https://github.com/Dj1-cyber/Web-Based-Grade-Management-System.git
+cd Web-Based-Grade-Management-System
 ```
 
 ### 2. Navigate to the Project Directory
