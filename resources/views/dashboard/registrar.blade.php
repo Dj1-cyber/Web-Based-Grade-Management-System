@@ -954,11 +954,11 @@
 
     <div class="card-body text-center">
 
-        <h6 class="text-primary mb-1">
+<h6 class="text-primary mb-1">
 
-            Rift Valley University
+    Web-Based Grade Management System
 
-        </h6>
+</h6>
 
         <small class="text-muted">
 

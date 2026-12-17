@@ -52,7 +52,7 @@
 
 <body>
 
-<h1>Rift Valley University</h1>
+<h1>Web-Based Grade Management System</h1>
 
 <h2>Official Academic Transcript</h2>
 

@@ -646,9 +646,9 @@
 
         <div class="card-body text-center">
 
-            <h6 class="text-success mb-1">
-                Rift Valley University
-            </h6>
+<h6 class="text-success mb-1">
+    Web-Based Grade Management System
+</h6>
 
             <small class="text-muted">
                 Teacher Academic Management Portal

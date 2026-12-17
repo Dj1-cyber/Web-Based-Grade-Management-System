@@ -2411,9 +2411,9 @@
 
                         <div class="col-md-7">
 
-                            <div class="fw-bold mb-1">
-                                Rift Valley University
-                            </div>
+                           <div class="fw-bold mb-1">
+                            Web-Based Grade Management System
+                        </div>
 
                             <div class="small text-secondary">
                                 Professional Web-Based Grade Management System

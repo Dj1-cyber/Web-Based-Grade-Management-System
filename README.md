@@ -1,3 +1,4 @@
+
 # Web-Based Grade Management System
 
 A web-based academic management system developed using Laravel to manage students, teachers, courses, enrollments, academic grades, and student performance.
@@ -36,7 +37,6 @@ The system supports four main user roles:
 - **Dashboards:** Separate dashboards for each user role.
 - **Profile Management:** Update account and password information.
 
-
 ## Technologies Used
 
 | Technology | Purpose |
@@ -64,13 +64,13 @@ The system supports four main user roles:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Dj1-cyber/Grade-Management-System.git
+git clone https://github.com/Dj1-cyber/Web-Based-Grade-Management-System.git
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd Grade-Management-System
+cd Web-Based-Grade-Management-System
 ```
 
 ### 3. Install PHP Dependencies
@@ -162,7 +162,7 @@ GPA and CGPA calculations consider course credit hours and grade points.
 
 ## Repository
 
-GitHub: https://github.com/Dj1-cyber/Grade-Management-System
+GitHub: https://github.com/Dj1-cyber/Web-Based-Grade-Management-System
 
 ## Developer
 
@@ -175,13 +175,61 @@ GitHub: https://github.com/Dj1-cyber/Grade-Management-System
 
 *Web-Based Grade Management System — Academic Management Made Easier.*
 
+
 ## Dashboard Screenshots
 
-### Dashboard – Overview
-![Dashboard Overview](public/images/dashboard-1.png)
+The system provides dedicated dashboards for administrators, registrars, teachers, and students.
 
-### Dashboard – Statistics
-![Dashboard Statistics](public/images/dashboard-2.png)
+### 1. Admin Dashboard
 
-### Dashboard – Additional Details
-![Dashboard Details](public/images/dashboard-3.png)
+![Admin Dashboard 1](public/images/admin-dashboard-1.png)
+
+![Admin Dashboard 2](public/images/admin-dashboard-2.png)
+
+![Admin Dashboard 3](public/images/admin-dashboard-3.png)
+
+![Admin Dashboard 4](public/images/admin-dashboard-4.png)
+
+![Admin Dashboard 5](public/images/admin-dashboard-5.png)
+
+![Admin Dashboard 6](public/images/admin-dashboard-6.png)
+
+![Admin Dashboard 7](public/images/admin-dashboard-7.png)
+
+![Admin Dashboard 8](public/images/admin-dashboard-8.png)
+
+![Admin Dashboard 9](public/images/admin-dashboard-9.png)
+
+![Admin Dashboard 10](public/images/admin-dashboard-10.png)
+
+### 2. Registrar Dashboard
+
+![Registrar Dashboard 1](public/images/registrar-dashboard-1.png)
+
+![Registrar Dashboard 2](public/images/registrar-dashboard-2.png)
+
+![Registrar Dashboard 3](public/images/registrar-dashboard-3.png)
+
+![Registrar Dashboard 4](public/images/registrar-dashboard-4.png)
+
+### 3. Teacher Dashboard
+
+![Teacher Dashboard 1](public/images/teacher-dashboard-1.png)
+
+![Teacher Dashboard 2](public/images/teacher-dashboard-2.png)
+
+![Teacher Dashboard 3](public/images/teacher-dashboard-3.png)
+
+![Teacher Dashboard 4](public/images/teacher-dashboard-4.png)
+
+### 4. Student Dashboard
+
+![Student Dashboard 1](public/images/student-dashboard-1.png)
+
+![Student Dashboard 2](public/images/student-dashboard-2.png)
+
+![Student Dashboard 3](public/images/student-dashboard-3.png)
+
+![Student Dashboard 4](public/images/student-dashboard-4.png)
+
+![Student Dashboard 5](public/images/student-dashboard-5.png)

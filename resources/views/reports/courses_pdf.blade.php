@@ -65,7 +65,7 @@
 
 <body>
 
-<h2>Rift Valley University</h2>
+<h2>Web-Based Grade Management System</h2>
 
 <h3>Web-Based Grade Management System</h3>
 

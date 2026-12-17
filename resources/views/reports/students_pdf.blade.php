@@ -262,7 +262,7 @@
     <div class="university-header">
 
         <div class="university-name">
-            Rift Valley University
+            Web-Based Grade Management System
         </div>
 
         <div class="university-system">
