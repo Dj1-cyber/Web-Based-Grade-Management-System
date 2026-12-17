@@ -1,4 +1,3 @@
-
 # Web-Based Grade Management System
 
 A web-based academic management system developed using Laravel to manage students, teachers, courses, enrollments, academic grades, and student performance.
@@ -65,27 +64,22 @@ The system supports four main user roles:
 
 ```bash
 git clone https://github.com/Dj1-cyber/Web-Based-Grade-Management-System.git
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
 cd Web-Based-Grade-Management-System
 ```
 
-### 3. Install PHP Dependencies
+### 2. Install PHP Dependencies
 
 ```bash
 composer install
 ```
 
-### 4. Install Frontend Dependencies
+### 3. Install Frontend Dependencies
 
 ```bash
 npm install
 ```
 
-### 5. Configure Environment
+### 4. Configure Environment
 
 Copy the example environment file:
 
@@ -99,7 +93,7 @@ Generate the application key:
 php artisan key:generate
 ```
 
-### 6. Configure SQLite Database
+### 5. Configure SQLite Database
 
 Create an empty SQLite database file at:
 
@@ -109,19 +103,19 @@ database/database.sqlite
 
 Ensure that the database connection in `.env` is configured for SQLite.
 
-### 7. Run Database Migrations
+### 6. Run Database Migrations
 
 ```bash
 php artisan migrate
 ```
 
-### 8. Build Frontend Assets
+### 7. Build Frontend Assets
 
 ```bash
 npm run build
 ```
 
-### 9. Start the Development Server
+### 8. Start the Development Server
 
 ```bash
 php artisan serve
@@ -174,7 +168,6 @@ GitHub: https://github.com/Dj1-cyber/Web-Based-Grade-Management-System
 ---
 
 *Web-Based Grade Management System — Academic Management Made Easier.*
-
 
 ## Dashboard Screenshots
 
@@ -233,3 +226,7 @@ The system provides dedicated dashboards for administrators, registrars, teacher
 ![Student Dashboard 4](public/images/student-dashboard-4.png)
 
 ![Student Dashboard 5](public/images/student-dashboard-5.png)
+
+### 5. Dashboard – Additional Details
+
+![Dashboard Details](public/images/dashboard-3.png)
