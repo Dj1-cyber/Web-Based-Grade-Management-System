@@ -6,7 +6,7 @@ use App\Models\Grade;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
-use Illuminate\Support\Facades\Storage;
+
 
 class ProfileController extends Controller
 {
@@ -70,43 +70,41 @@ class ProfileController extends Controller
     /**
      * Update profile.
      */
-    public function update(Request $request)
-    {
-        $user = Auth::user();
 
-        $request->validate([
-            'name' => 'required|string|max:255',
-            'email' => 'required|email|max:255|unique:users,email,' . $user->id,
-            'profile_photo' => 'nullable|image|mimes:jpg,jpeg,png|max:2048',
-        ]);
+public function update(Request $request)
+{
+    $user = Auth::user();
+$request->validate(
+    [
+        'name' => 'required|string|max:255',
+        'email' => 'required|email|max:255|unique:users,email,' . $user->id,
+        'profile_photo' => 'nullable|image|mimes:jpg,jpeg,png|max:15360',
+    ],
+    [
+        'profile_photo.max' => 'Profile photo is too large. Maximum allowed size is 15 MB.',
+        'profile_photo.image' => 'Please upload a valid image.',
+        'profile_photo.mimes' => 'Only JPG, JPEG and PNG images are allowed.',
+    ]
+);
 
-        $user->name = $request->name;
-        $user->email = $request->email;
+    $user->name = $request->name;
+    $user->email = $request->email;
 
-        if ($request->hasFile('profile_photo')) {
+    if ($request->hasFile('profile_photo')) {
 
-            if (
-                $user->profile_photo &&
-                Storage::disk('public')->exists($user->profile_photo)
-            ) {
-                Storage::disk('public')->delete($user->profile_photo);
-            }
+        $path = $request->file('profile_photo')
+            ->store('profile_photos', 'public');
 
-            $path = $request->file('profile_photo')
-                ->store('profile_photos', 'public');
-
-            $user->profile_photo = $path;
-        }
-
-        $user->save();
-
-        return redirect()
-            ->route('profile.index')
-            ->with(
-                'success',
-                'Profile updated successfully.'
-            );
+        $user->profile_photo = $path;
     }
+
+    $user->save();
+
+    return redirect()
+        ->route('profile.index')
+        ->with('success', 'Profile updated successfully.');
+}
+
 
 
     /**
@@ -123,6 +121,7 @@ class ProfileController extends Controller
      */
     public function changePassword(Request $request)
     {
+
         $request->validate([
             'current_password' => ['required'],
             'password' => ['required', 'confirmed', 'min:8'],
